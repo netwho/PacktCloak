@@ -1,5 +1,10 @@
 # PacketCloak
 
+> [!WARNING]
+> **No longer maintained.** This Lua plugin is no longer developed or updated and is not supported on Wireshark 5.0.
+> Its replacement is **[PacketSanitizerPro](https://github.com/netwho/PacketSanitizerPro)**, a native (C/C++/Qt) Wireshark plugin. Note: PacketSanitizerPro anonymises IP and MAC addresses in a sanitised copy of the capture rather than cloaking them live in the Wireshark window.
+> Please use PacketSanitizerPro instead. This repository stays available for reference only.
+
 [![Version](https://img.shields.io/badge/version-0.2.16-blue.svg)](CHANGELOG.md)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](LICENSE)
 [![Wireshark](https://img.shields.io/badge/Wireshark-3.0%2B-1679A7.svg)](https://www.wireshark.org/)
